@@ -1,0 +1,2 @@
+# Factory-management-Production-data-analysis-Preventive-mantainance-Mathematical-modeling-Flow-shop
+In the first section, data collected from the shop floor are analyzed. In the second section, a Markov chain model is developed to implement preventive maintenance. In the third section, a stochastic MIP model determines which machines and tools to purchase and which workers to hire. Finally a queueing theory approach is used to optimize routing.
