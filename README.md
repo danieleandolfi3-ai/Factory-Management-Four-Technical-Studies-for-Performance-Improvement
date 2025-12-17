@@ -8,4 +8,4 @@ Finally a queueing theory approach is used to optimize routing in a completly au
 
 Matlab code is not provided, each folder contains a 10 page report in which problem and solution are proposed.
 
-![Filters](https://github.com/danieleandolfi3-ai/Manufacturing-systems-engineering-Four-Technical-Studies-for-Performance-Improvement/blob/main/Factory-Layout.jpg)
+![Filters](https://github.com/danieleandolfi3-ai/Manufacturing-systems-engineering-Four-Technical-Studies-for-Performance-Improvement/blob/main/Factory-Layout.png)
